@@ -46,10 +46,18 @@ export default defineComponent({
     <div
       class="relative z-10 w-full max-w-[95vw] lg:max-w-7xl mx-auto flex flex-col items-center px-4"
     >
-      <span
-        class="label-ui text-hinoki-gold opacity-80 mb-6 block tracking-extreme-ui text-xs md:text-sm animate-fade-in-up"
-        >MUSUBI 結び</span
-      >
+      <div class="flex flex-col items-center mb-6 animate-fade-in-up">
+        <img
+          src="/photo/logo_musubi.png"
+          alt="MUSUBI Logo"
+          class="h-10 md:h-14 w-auto opacity-90 mb-3 object-contain"
+        />
+        <span
+          class="label-ui text-hinoki-gold opacity-80 block tracking-extreme-ui text-xs md:text-sm"
+        >
+          MUSUBI 結び
+        </span>
+      </div>
 
       <h1
         class="text-4xl sm:text-5xl md:text-6xl 2xl:text-8xl mb-8 tracking-wide text-washi-cream leading-[1.1] font-shippori font-light flex flex-wrap justify-center text-center"

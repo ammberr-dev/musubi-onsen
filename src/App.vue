@@ -186,11 +186,15 @@ const services = [
         "
       >
         <div class="max-w-7xl mx-auto flex items-center justify-between">
-          <div
-            @click="scrollToTop"
-            class="text-hinoki-gold font-shippori text-2xl tracking-tighter cursor-pointer nav-link"
-          >
-            MUSUBI <span class="text-[10px] ml-1 opacity-50 tracking-widest">結び</span>
+          <div @click="scrollToTop" class="flex items-center gap-3 cursor-pointer nav-link group">
+            <img
+              src="/photo/logo_musubi.png"
+              alt="MUSUBI Logo"
+              class="h-6 md:h-8 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity transform -translate-y-0.5 translate-x-3"
+            />
+            <div class="text-hinoki-gold font-shippori text-2xl tracking-tighter">
+              MUSUBI <span class="text-[10px] ml-1 opacity-50 tracking-widest">結び</span>
+            </div>
           </div>
 
           <div class="hidden md:flex items-center gap-10">
